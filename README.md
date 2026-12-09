@@ -92,4 +92,3 @@ SQLD·SQLP 학습 자료를 활용해 문제 풀이와 학습 현황을 관리�
 ## 📫 Contact
 
 - GitHub: [@wallgot](https://github.com/wallgot)
->>>>>>> origin/main
